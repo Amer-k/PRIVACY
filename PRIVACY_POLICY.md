@@ -1,6 +1,6 @@
 # Privacy Policy – Muslim Companion
 
-**Effective date:** January 21, 2026
+**Effective date:** December 4, 2026
 
 Muslim Companion (“the app”) respects your privacy. This policy explains what data the app processes and why.
 
@@ -21,7 +21,17 @@ Muslim Companion (“the app”) respects your privacy. This policy explains wha
 
 ---
 
+## AI questions and label scanning
+
+When you submit an E-Fatwa question, Muslim Companion sends the question, selected school of thought and language to the E-Fatwa service. The service uses OpenAI to process requests and generate answers. Questions can reveal religious beliefs and other personal information. Please leave out names, contact details and information about other people. You can use the prayer timetable and other offline features without submitting an AI request.
+
+The halal scanner reads the photo on your device. Camera captures use the app’s temporary cache. You can review and edit the recognized text. Tapping Check sends the product name, ingredients, notes, language and a randomly generated app-installation identifier to the service. The photo stays on the device. The installation identifier helps the service track feature usage.
+
+The service receives network information such as your IP address and may receive a Firebase App Check token to verify the app. Operational audit records can include excerpts from questions and answers, timestamps, request status, usage information and identifiers derived from requests. The backend’s default audit retention setting is 90 days. Service log retention depends on the hosting configuration. The service can cache answers for reuse on matching questions, with a default cache lifetime of 30 days. These settings can vary by deployment. Opening an external scripture source connects your browser to that source.
+
 ## Advertising
+
+Ad-supported builds can also request ads from Meta Audience Network. When an ad is requested, Meta may receive device, network and ad-interaction information. [Meta Privacy Policy](https://www.facebook.com/privacy/policy/)
 
 The app shows ads provided by **Google AdMob**. AdMob may collect or use data (such as advertising ID, device information, and usage data) to serve and measure ads. This is subject to [Google’s Privacy Policy](https://policies.google.com/privacy) and [AdMob’s program policies](https://support.google.com/admob/answer/6128543). You can control ad personalization in your device settings (e.g. **Opt out of Ads Personalization** in Android).
 
@@ -31,7 +41,7 @@ The app shows ads provided by **Google AdMob**. AdMob may collect or use data (s
 
 - No account creation or login
 - No selling of your personal data to third parties
-- No collection of sensitive personal information beyond what’s needed for the features you enable
+
 
 ---
 
@@ -74,8 +84,8 @@ If you choose to send an incident report (e.g. after a crash), the app may attac
 | Location          | Prayer times and Qibla based on your location |
 | Notifications     | Prayer reminders, Athan, Azkar & Quran reminders |
 | Exact alarms      | Trigger Athan at exact prayer time           |
-| Camera            | Take a photo in Image Studio                 |
-| Storage (photos)  | Choose or save images in Image Studio        |
+| Camera            | Take a photo in Image Studio or scan a product label                 |
+| Storage (photos)  | Select a label photo or choose and save Image Studio images        |
 | Internet / network| Prayer times, resources, and ads             |
 | Vibration         | Optional feedback                            |
 
